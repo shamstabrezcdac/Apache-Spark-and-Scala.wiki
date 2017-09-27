@@ -18,6 +18,7 @@ Examples of using Big Data NYSE,CERN Lab
 * Its a processing engine which only process the data.
 
 Spark Components
+
 Spark has 4 Libraries
 1. Spark Sql
 2. GraphX
@@ -30,3 +31,4 @@ Spark Provides four APIs
 3. Python
 4. R
 
+Spark is 100 times faster than MapReduce according to Databricks
